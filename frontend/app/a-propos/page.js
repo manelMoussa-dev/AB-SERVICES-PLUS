@@ -6,7 +6,7 @@ import { Reveal, Stagger, Item } from "@/components/Motion";
 
 export const metadata = {
   title: "À propos",
-  description: "Découvrez AB SERVICES+, sa mission, sa vision, ses valeurs et son fondateur Bouraoui Abdallah.",
+  description: "Découvrez AB SERVICES+, sa mission, sa vision, ses valeurs et son fondateur Bourawi Abdallah.",
 };
 
 const List = ({ items }) => (
@@ -46,16 +46,16 @@ export default function About() {
 
       <section id="fondateur" className="py-20">
         <div className="container-x">
-          <Reveal><SectionTitle center eyebrow="Le fondateur" title="Bouraoui Abdallah" /></Reveal>
+          <Reveal><SectionTitle center eyebrow="Le fondateur" title="Bourawi Abdallah" /></Reveal>
           <div className="mt-12 grid items-center gap-12 lg:grid-cols-2">
             <Reveal>
               <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl border-4 border-brand shadow-card">
-                <Image src="/fondateur.png" alt="Bouraoui Abdallah, fondateur de AB SERVICES+" fill sizes="(max-width: 1024px) 90vw, 448px" className="object-cover object-top" />
+                <Image src="/fondateur.png" alt="Bourawi Abdallah, fondateur de AB SERVICES+" fill sizes="(max-width: 1024px) 90vw, 448px" className="object-cover object-top" />
               </div>
             </Reveal>
             <Reveal delay={0.1}>
               <h3 className="text-xl font-bold text-brand-gold">Fondateur de AB SERVICES+</h3>
-              <p className="mb-6 mt-3 text-neutral-600">Bouraoui Abdallah est le fondateur de AB SERVICES+. À travers cette entreprise, il souhaite proposer des services professionnels adaptés aux besoins des clients, en associant compétences, accompagnement et solutions innovantes. Sa vision repose sur la qualité du service, la confiance et la construction de relations durables avec les clients et les partenaires.</p>
+              <p className="mb-6 mt-3 text-neutral-600">Bourawi Abdallah est le fondateur de AB SERVICES+. À travers cette entreprise, il souhaite proposer des services professionnels adaptés aux besoins des clients, en associant compétences, accompagnement et solutions innovantes. Sa vision repose sur la qualité du service, la confiance et la construction de relations durables avec les clients et les partenaires.</p>
               <blockquote className="rounded-2xl border border-brand-gold border-l-[6px] border-l-brand bg-brand-soft p-7 text-lg italic">
                 « L’innovation prend tout son sens lorsqu’elle répond à un besoin réel. Notre ambition est de transformer les idées en solutions utiles, durables et créatrices de valeur. »
               </blockquote>

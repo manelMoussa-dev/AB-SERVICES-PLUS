@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Lightbulb, Star, ShieldCheck, Handshake, Target, Zap, Globe2 } from "lucide-react";
-import { Reveal, Stagger, Item, Float } from "@/components/Motion";
+import { Reveal, Stagger, Item } from "@/components/Motion";
+import HeroAnimation from "@/components/HeroAnimation";
 import { SectionTitle } from "@/components/PageHero";
 import { CATEGORIES } from "@/lib/data";
 
@@ -21,10 +21,10 @@ export default function Home() {
   return (
     <>
       <section className="overflow-hidden bg-[#0d0d0d] bg-[radial-gradient(circle_at_80%_20%,rgba(255,193,7,.35),transparent_50%)] py-20 text-white lg:py-28">
-        <div className="container-x grid items-center gap-12 lg:grid-cols-[1.2fr_.8fr]">
-          <Reveal>
+        <div className="container-x grid grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-8 lg:gap-12">
+          <Reveal className="min-w-0">
             <span className="mb-5 inline-block rounded-full border border-brand/40 bg-brand/15 px-4 py-1.5 text-sm font-semibold text-brand">AB SERVICES+</span>
-            <h1 className="mb-5 text-4xl font-extrabold leading-[1.1] md:text-6xl">
+            <h1 className="mb-5 text-4xl font-extrabold leading-[1.1] md:text-4xl lg:text-6xl">
               Innovative IT Services. <span className="bg-brand-grad bg-clip-text text-transparent">Greater Together.</span>
             </h1>
             <p className="mb-8 max-w-xl text-lg text-neutral-300">
@@ -35,11 +35,7 @@ export default function Home() {
               <Link href="/contact" className="btn border-white text-white hover:bg-white hover:text-black">Demander un devis</Link>
             </div>
           </Reveal>
-          <Float>
-            <div className="rounded-3xl bg-white p-7 shadow-[0_30px_60px_rgba(0,0,0,.5)]">
-              <Image src="/logo.png" alt="Logo AB SERVICES+ : innovation et collaboration" width={1536} height={1024} priority />
-            </div>
-          </Float>
+          <div className="min-w-0"><HeroAnimation /></div>
         </div>
       </section>
 
