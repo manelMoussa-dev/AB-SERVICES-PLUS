@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-ink-soft antialiased; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+
+@layer components {
+  .container-x { @apply mx-auto w-[min(1160px,92%)]; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-transparent px-7 py-3 font-bold transition duration-200 disabled:opacity-60; }
+  .btn-primary { @apply bg-brand-grad text-ink shadow-[0_8px_20px_rgba(245,158,11,.35)] hover:-translate-y-0.5 hover:shadow-[0_12px_26px_rgba(245,158,11,.5)]; }
+  .btn-dark { @apply bg-ink text-brand hover:bg-neutral-800; }
+  .btn-outline { @apply border-ink text-ink hover:bg-ink hover:text-brand; }
+  .btn-sm { @apply px-5 py-2 text-sm; }
+  .card { @apply rounded-2xl border border-brand-line bg-white p-7 shadow-card transition duration-300 hover:-translate-y-1.5 hover:border-brand; }
+  .icon-box { @apply mb-4 grid h-14 w-14 place-items-center rounded-2xl bg-brand-grad text-ink; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[.12em] text-brand-gold; }
+  .title { @apply mt-2 text-3xl font-extrabold leading-tight md:text-4xl; }
+  .bar { @apply mt-4 block h-1.5 w-[70px] rounded bg-brand-grad; }
+  .input { @apply w-full rounded-xl border-[1.5px] border-[#d9d2bd] bg-white px-3.5 py-3 outline-none transition focus:border-brand-gold focus:ring-4 focus:ring-brand/25; }
+  .label { @apply mb-1.5 block text-sm font-semibold; }
+  .err { @apply mt-1 text-xs text-red-600; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
