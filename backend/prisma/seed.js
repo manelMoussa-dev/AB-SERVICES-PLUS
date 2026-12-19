@@ -40,7 +40,10 @@ const SERVICES = {
 
 async function main() {
   const email = (process.env.ADMIN_EMAIL || 'admin@abservicesplus.com').toLowerCase();
-  const password = process.env.ADMIN_PASSWORD || 'ChangeMe!2026';
+  const password = process.env.ADMIN_PASSWORD;
+  if (!password || password.length < 10) {
+    throw new Error('Définissez ADMIN_PASSWORD (10 caractères minimum) dans backend/.env avant le seed.');
+  }
   await prisma.user.upsert({
     where: { email },
     update: {},
